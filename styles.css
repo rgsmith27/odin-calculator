@@ -1,0 +1,30 @@
+* {
+    box-sizing: border-box;
+}
+
+#entry{
+    height: 100px;;
+}
+
+#results{
+    height: 100px;
+} 
+
+.button-row{
+    display: flex;
+    max-height: 100px;
+}
+
+.digit{
+    aspect-ratio: 1;
+    flex-grow: 1;
+}
+
+.operator{
+    aspect-ratio: 1;
+    flex-grow: 1;
+}
+
+ #clear{
+    flex-grow: 2;
+ }
